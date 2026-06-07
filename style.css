@@ -1,0 +1,241 @@
+/* ==========================================================================
+   1. CONFIGURACIÓN GLOBAL
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #e5e5e5; /* Fondo gris suave para resaltar la hoja */
+    margin: 0;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ==========================================================================
+   2. ESTRUCTURA Y CONTENEDORES (MARCOS)
+   ========================================================================== */
+/* Marco exterior que simula la hoja de papel */
+.cv-frame {
+    background-color: #ffffff;
+    max-width: 800px;
+    width: 100%;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+/* Borde interno delgado color nude/arena */
+.cv-inner-container {
+    border: 2px solid #ebdcd7; 
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Espacio uniforme separado entre cada cuadro */
+    box-sizing: border-box;
+}
+
+/* Estilo base para los bloques o cuadros independientes */
+.cv-box {
+    background-color: #fcfbfa; /* Fondo roto para dar textura */
+    border: 1px solid #ebdcd7;  /* Bordes suaves */
+    padding: 25px;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   3. TIPOGRAFÍA Y DISEÑO DE SECCIONES
+   ========================================================================== */
+/* Títulos de cada bloque en mayúsculas */
+.box-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #111111;
+    margin: 0 0 20px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #ebdcd7; /* Línea separadora interna */
+    text-transform: uppercase;
+}
+
+/* Contenido de los textos informativos */
+.profile-details p {
+    font-size: 0.92rem;
+    margin: 8px 0;
+    color: #444;
+}
+
+/* Alineación e items internos de bloques académicos/experiencia */
+.experience-item, .academic-item {
+    margin-bottom: 20px;
+}
+
+.experience-item:last-child, .academic-item:last-child {
+    margin-bottom: 0;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5px;
+}
+
+.item-header h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+    color: #222;
+}
+
+.item-date {
+    font-size: 0.85rem;
+    color: #8c7e7a;
+    font-style: italic;
+}
+
+.company {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #6e5f5b;
+    margin: 0 0 8px 0;
+}
+
+.item-description {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.88rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   4. CABECERA (FOTO Y TITULAR)
+   ========================================================================== */
+.header-box {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #ffffff;
+    border: none;
+    padding: 10px 0 20px 0;
+    border-bottom: 1px solid #ebdcd7;
+}
+
+.photo-wrapper {
+    flex: 0 0 120px;
+}
+
+/* Foto de perfil configurada como elemento interactivo */
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #ebdcd7;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05); /* Efecto de acercamiento al pasar el mouse */
+}
+
+.title-wrapper {
+    flex: 1;
+}
+
+.title-wrapper h1 {
+    font-size: 2.4rem;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin: 0 0 5px 0;
+    color: #222;
+}
+
+.occupation {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #8c7e7a;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* ==========================================================================
+   5. PIE DE PÁGINA (CONTACTO EN 3 COLUMNAS)
+   ========================================================================== */
+.footer-box {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border: none;
+    border-top: 1px solid #ebdcd7;
+    padding: 20px 0 0 0;
+}
+
+.contact-card {
+    width: 30%;
+    text-align: center;
+}
+
+.contact-title {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #111;
+    margin-bottom: 4px;
+}
+
+.contact-text {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* ==========================================================================
+   6. VENTANA MODAL (PANTALLA COMPLETA INTERACTIVA)
+   ========================================================================== */
+/* Fondo oscuro translúcido */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor de la imagen ampliada */
+.modal-content {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+    animation: zoomIn 0.3s ease; /* Transición suave de entrada */
+}
+
+/* Botón de cierre (X) */
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #ebdcd7;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-btn:hover {
+    color: #fff;
+}
+
+/* Animación de zoom para la foto */
+@keyframes zoomIn {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

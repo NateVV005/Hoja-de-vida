@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cv-frame">
+        <div class="cv-inner-container">
+            
+            <header class="cv-box header-box">
+                <div class="photo-wrapper">
+                    <!-- Tu foto de perfil con la clase y el ID necesarios para el efecto de agrandar -->
+                    <img src="Foto Carnet nsvv.png" alt="Foto de Perfil" class="profile-pic" id="btnVerificar">
+                </div>
+                <div class="title-wrapper">
+                    <h1 id="fullName">Nathan Stalyn Vivas Villagomez</h1>
+                    <p class="occupation">Estudiante de Ingeniería en Ciencias de la Computacion</p>
+                </div>
+            </header>
+
+            <section class="cv-box">
+                <h2 class="box-title">SOBRE MÍ</h2>
+                <div class="profile-details">
+                    <p>Estudiante de 5to semestre de Ciencias de la Computación con solidos conocimientos en Programación Orientada a Objetos, Estructura de Datos, Redes de computadores y Administración de Sistemas Operativos. Cuento con experiencia practica en gestión de inventarios y bases de datos, además de manejo y configuración básica de redes, Busco oportunidad de pasantía en el área de sistemas o TI donde pueda aplicar mis conocimientos, contribuir a la optimización de procesos tecnológicos y continuar desarrollándome profesionalmente.</p>
+                </div>
+            </section>
+
+            <section class="cv-box">
+                <h2 class="box-title">EXPERIENCIA PROFESIONAL / PROYECTOS</h2>
+                
+                <div class="experience-item">
+                    <div class="item-header">
+                        <h3>Ayudante de bodega/Asistente de inventario</h3>
+                        <span class="item-date">Feb 2023 - May 2023</span>
+                    </div>
+                    <p class="company">Ferreteria Galucor </p>
+                    <ul class="item-description">
+                        <li>Control y organización del inventario de mercadería.</li>
+                        <li>Recepción, traslado y ubicación de productos, manteniendo el orden y lacorrecta rotación del stock.</li>
+                        <li>Coordinación con proveedores y apoyo logístico al equipo interno paragarantizar un flujo eficiente de materiales.</li>
+                        <li>Optimización de registros y control de inventario mediante funciones avanzadas de Microsoft Excel.</li>
+                    </ul>
+                </div>
+                                <div class="experience-item">
+                    <div class="item-header">
+                        <h3>Desarrollador de Videojuegos (Jammer)</h3>
+                        <span class="item-date">Nov 2025 - Feb 2026</span>
+                    </div>
+                    <p class="company">GameJamPlus </p>
+                    <ul class="item-description">
+                        <li>Diseño y desarrollo de mecánicas lógicas y prototipado rápido de entornos interactivos.</li>
+                        <li>Colaboración multidisciplinaria en entornos de alta presión de tiempo.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+            <!-- CUADRO 4: FORMACIÓN ACADÉMICA -->
+            <section class="cv-box">
+                <h2 class="box-title">FORMACIÓN ACADÉMICA</h2>
+                
+                <div class="academic-item">
+                    <div class="item-header">
+                        <h3>Estudios Superiores (En Curso)</h3>
+                        <span class="item-date">Mayo 2024 - Presente</span>
+                    </div>
+                    <p class="company">Universidad Politécnica Salesiana</p>
+                </div>
+
+                <div class="academic-item">
+                    <div class="item-header">
+                        <h3>Educación Secundaria</h3>
+                        <span class="item-date">2021 - 2023</span>
+                    </div>
+                    <p class="company">Unidad Educativa Claire Bucaram de Aivas</p>
+                </div>
+
+                <div class="academic-item">
+                    <div class="item-header">
+                        <h3>Educación Primaria</h3>
+                        <span class="item-date">2011 - 2021</span>
+                    </div>
+                    <p class="company">Unidad Educativa Claire Bucaram de Aivas</p>
+                </div>
+            </section>
+
+            <!-- CUADRO 5: ESTUDIOS VARIOS -->
+            <section class="cv-box">
+                <h2 class="box-title">ESTUDIOS VARIOS</h2>
+                
+                <div class="academic-item">
+                    <div class="item-header">
+                        <h3>Herramientas de colaboración digital </h3>
+                        <span class="item-date">Feb 2024</span>
+                    </div>
+                    <p class="company">ESPOL | 80 Horas</p>
+                </div>
+
+                <div class="academic-item">
+                    <div class="item-header">
+                        <h3>Curso de Redes y Enrutamiento Cisco</h3>
+                        <span class="item-date">Ene 2026 - Mar 2026</span>
+                    </div>
+                    <p class="company">Autoaprendizaje Académico | 60 Horas</p>
+                </div>
+            </section>
+
+            <footer class="cv-box footer-box">
+                <div class="contact-card">
+                    <span class="contact-title">DIRECCIÓN</span>
+                    <span class="contact-text">Guayaquil, Ecuador, Sauces 7</span>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-title">TELÉFONO</span>
+                    <span class="contact-text" id="phoneText">+593 099 520 5050</span>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-title">E-MAIL</span>
+                    <span class="contact-text">nathanvivasvillagomez@gmail.com</span>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-title">Linkedin</span>
+                    <span class="contact-text">NathanVivasV</span>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <div id="photoModal" class="modal">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <img class="modal-content" id="modalImg" alt="Foto Ampliada">
+    </div>
+
+    <!-- Unica vinculación del archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
